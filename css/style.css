@@ -2,6 +2,13 @@ body {
 	background-color: #F6F8F9
 }
 
+header{
+	position: sticky;
+	top: 10px;
+	z-index: 999;
+	background-color: #F6F8F9;
+}
+
 .logo-head {
 	display: inline-block;
 	color: #FA6980;
@@ -27,6 +34,14 @@ body {
 .nav-link.active {
 	color: #343638;
 	margin-right: 25px;
+}
+
+.header-img {
+	display: inline-block;
+	vertical-align: middle;
+	width: 30px;
+	height: 30px;
+	border-radius: 50%;   /* აუცილებელია, რომ სურათი მრგვალი გახდეს */
 }
 
 h1 {
