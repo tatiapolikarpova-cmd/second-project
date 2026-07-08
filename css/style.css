@@ -35,7 +35,7 @@ h1 {
 	color: #202124;
 	margin: 43px 0px 40px 140px;
 }
-.section_1 {
+.section_1, .gallery {
 	width: 1170px;
 	margin-left: 140px;
 	font-size: 0px;
@@ -81,6 +81,7 @@ h1 {
 .card-footer {
   margin-top: 11px;
   margin-left: 40px;
+}
 
 .time-icon {
   width: 16px;          
@@ -96,4 +97,38 @@ h1 {
   color: #CBD0D3;       
   display: inline-block;
   vertical-align: middle; 
+}
+
+.gallery {
+    width: 1170px;
+	margin-left: 140px;
+	margin-right: 140px;
+	font-size: 0px;
+}
+
+
+.gallery-wrapper-1 {
+	display: inline-block;
+	width: 760px;
+}
+
+.gallery-img-1 {
+	width: 760px;
+	height: 460px;
+	object-fit: cover;
+	margin-bottom: 40px;
+}
+
+
+.gallery-wrapper-2 {
+	display: inline-block;
+	width: 360px;
+}
+
+.gallery-img-2 {
+	width: 360px;
+	height: 210px;
+	object-fit: cover;
+	margin-left: 40px;
+	margin-bottom: 102px;
 }
